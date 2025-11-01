@@ -1,0 +1,145 @@
+Here’s a complete app prompt for a Management System for a Mexican Mom-and-Pop Bakery (Panadería de Colonia) — designed in MVP (Minimum Viable Product) terms, with local flavor, realistic features, and a path for scaling or white-labeling later.
+
+🥖 App Prompt: Panadería MX – Bakery Management System (MVP)
+
+Goal:
+A simple, friendly, and affordable management system for traditional neighborhood bakeries (panaderías de colonia) in Mexico. Designed to help small family-run shops manage daily production, sales, inventory, and orders, while keeping a warm “local business” touch.
+
+🌮 Core Concept
+
+Panadería MX is a mobile & web app that helps local bakeries manage their daily operations:
+
+Track bread production batches (bolillos, conchas, cuernitos, pan dulce, etc.)
+
+Manage inventory of ingredients (harina, manteca, azúcar, etc.)
+
+Record sales (both counter and delivery)
+
+Handle customer orders (for fiestas, desayunos, etc.)
+
+Generate basic accounting summaries (daily totals, expenses, cash flow)
+
+Allow multi-user access (family members, cashiers, bakers)
+
+🧁 MVP Features
+1. Dashboard
+
+Overview of daily production, total sales, and pending orders.
+
+Simple charts for “today vs yesterday” performance.
+
+“Pan del Día” quick alert for high-selling products.
+
+2. Inventory Management
+
+Add ingredients and supplies with quantity and cost tracking.
+
+Auto-deduct ingredients when production batches are logged.
+
+Low-stock alerts (“¡Se está acabando la harina!”).
+
+3. Production Planner
+
+Create daily or weekly baking plans (e.g., 200 bolillos, 50 conchas).
+
+Track baking times and oven batches.
+
+Optional timers and notifications for each batch.
+
+4. Point of Sale (POS)
+
+Simple touchscreen/cash register interface for in-store sales.
+
+Product catalog with photos (pan dulce, galletas, pasteles).
+
+Support for cash, card, or QR payments (MercadoPago, Clip, etc.)
+
+Optional printable or digital receipts.
+
+5. Orders & Customers
+
+Record special/custom orders (cakes, events, bulk orders).
+
+Save regular customer info and preferences.
+
+WhatsApp integration for order reminders or confirmations.
+
+6. Reports & Finances
+
+Daily/weekly/monthly sales summaries.
+
+Ingredient cost breakdowns.
+
+Simple profit/loss view.
+
+Export to Excel or PDF.
+
+7. Multi-User & Roles
+
+Admin: owner
+
+Cashier: daily sales
+
+Baker: production and inventory view
+
+Optional employee time tracking
+
+💻 Technical MVP Stack
+
+Frontend: React (Web) + Flutter (Mobile App)
+
+Backend: Node.js + Express
+
+Database: Firebase or PostgreSQL
+
+Auth: Google or email/password
+
+Payments: MercadoPago API integration
+
+Deployment: DigitalOcean / Render / Azure App Service
+
+Localization: Spanish (MX), with local phrases and currency (MXN)
+
+📱 Later-Phase Add-ons
+
+Delivery & Route Tracking: For local deliveries or pickups.
+
+Supplier Module: Link to flour and dairy suppliers.
+
+Loyalty System: “Puntos por concha” rewards program.
+
+Marketing Module: Send WhatsApp or SMS promos to frequent customers.
+
+White-Label Mode: Adaptable for other small food businesses (tortillerías, carnicerías, etc.).
+
+🎨 Design Style
+
+Warm and nostalgic Mexican bakery vibe.
+
+Pastel tones (cream, brown, pink).
+
+Icons of conchas, bolillos, and coffee cups.
+
+Family-friendly UX with large buttons and minimal typing.
+
+Optional “Modo Doña Lupita” with simplified interface for older users.
+
+💬 Example User Stories
+
+“Doña Lupita logs in every morning, checks how many bolillos to bake today, and sees she’s low on sugar.”
+
+“Her son updates the sales from the counter and the app calculates the total and profit.”
+
+“A customer orders a birthday cake via WhatsApp, and it’s automatically added to the pending orders list.”
+
+🪙 Monetization (Mexico Focus)
+
+Free tier: Local-only use with limited reports.
+
+Pro tier (MX$99–199/month): Full reports, WhatsApp integration, multi-user.
+
+Enterprise tier: Multi-branch support for franchises or larger panaderías.
+
+Payment via MercadoPago, Stripe MX, or Oxxo Pay.
+
+Would you like me to expand this into a white-labeled scalable version (for other food shops like tortillerías or carnicerías), or keep it strictly focused on panaderías for now?
